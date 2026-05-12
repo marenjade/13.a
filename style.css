@@ -1,0 +1,25 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #9ed2df;
+}
+
+main {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+}
+
+#sketch-holder {
+  width: min(100vw, 1120px);
+}
+
+canvas {
+  display: block;
+  width: 100% !important;
+  height: auto !important;
+}
